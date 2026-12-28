@@ -7,7 +7,7 @@ import re
 import zipfile
 from difflib import SequenceMatcher
 
-from pipeline import FILES
+from backend.pipeline import FILES
 
 LIMIT = 512 * 1024**2
 OPTIONAL = {"DEATHDATE", "STOP", "DESCRIPTION", "TYPE"}

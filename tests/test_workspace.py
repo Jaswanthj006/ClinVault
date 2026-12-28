@@ -5,10 +5,10 @@ import unittest
 from pathlib import Path
 
 import main
-import workspace
-from imports import Invalid
-from pipeline import DEFAULT, FILES, build
-from test_imports import fixtures
+from backend import workspace
+from backend.imports import Invalid
+from backend.pipeline import DEFAULT, FILES, build
+from tests.test_imports import fixtures
 
 
 class Research(unittest.TestCase):

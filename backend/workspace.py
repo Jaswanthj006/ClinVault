@@ -7,9 +7,9 @@ import sqlite3
 import time
 from contextlib import closing, contextmanager
 
-from guard import validate
-from imports import Invalid
-from pipeline import cohort
+from backend.guard import validate
+from backend.imports import Invalid
+from backend.pipeline import cohort
 
 
 @contextmanager

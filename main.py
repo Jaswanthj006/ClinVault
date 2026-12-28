@@ -11,12 +11,12 @@ from contextlib import closing
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 
-import workspace
-from guard import Guard, catalog
-from imports import LIMIT, Invalid, inspect_files, receive, validate_mapping
-from pipeline import DEFAULT, ROOT, build, cohort
+from backend import workspace
+from backend.guard import Guard, catalog
+from backend.imports import LIMIT, Invalid, inspect_files, receive, validate_mapping
+from backend.pipeline import DEFAULT, ROOT, build, cohort
 
-PRIVATE = ROOT / ".private"
+PRIVATE = ROOT.parent / ".private"
 STORE = PRIVATE / "store.db"
 LIBRARY = PRIVATE / "library"
 PENDING = PRIVATE / "pending"
@@ -315,7 +315,7 @@ class Handler(BaseHTTPRequestHandler):
         if self.path not in files:
             return self.respond({}, 404)
         name, mime = files[self.path]
-        self.respond((ROOT / "web" / name).read_bytes(), mime=mime)
+        self.respond((ROOT.parent / "ui" / "web" / name).read_bytes(), mime=mime)
 
     def do_POST(self):
         try:

@@ -27,9 +27,9 @@ The ledger contains 1,249 exact repeats and 14,640 incompatible filtration units
 Use the original folder as DATA_DIR. The seeds repeat the group assignments and event choices. Patient IDs and private keys are generated afresh.
 
 ```sh
-python3 test_holdout.py --data-dir "$DATA_DIR" --runs 100 --seed 3464132713
-python3 review_partitions.py --data-dir "$DATA_DIR" --seed 2877438493
-python3 test_vault.py
+python3 -m tests.test_holdout --data-dir "$DATA_DIR" --runs 100 --seed 3464132713
+python3 -m tests.review_partitions --data-dir "$DATA_DIR" --seed 2877438493
+python3 -m tests.test_vault
 CLIN_URL=http://127.0.0.1:8000 python3 -m unittest -v
 ```
 

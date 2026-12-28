@@ -1,7 +1,7 @@
 from math import isfinite
 from threading import Lock
 
-from pipeline import DEFAULT, UNITS
+from backend.pipeline import DEFAULT, UNITS
 
 
 class Guard:
@@ -47,7 +47,7 @@ def catalog(db):
     # Only recognized clinical codes and ingredients may appear in public controls.
     import json
 
-    from pipeline import ROOT
+    from backend.pipeline import ROOT
 
     labels = json.loads((ROOT / "labels.json").read_text())
     dx = [

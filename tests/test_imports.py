@@ -9,9 +9,9 @@ import zipfile
 from contextlib import closing
 from pathlib import Path
 
-from imports import LIMIT, Invalid, inspect_files, receive, suggest, validate_mapping
+from backend.imports import LIMIT, Invalid, inspect_files, receive, suggest, validate_mapping
 from main import prepare
-from pipeline import DEFAULT, FILES, build, cohort, day, identity
+from backend.pipeline import DEFAULT, FILES, build, cohort, day, identity
 
 
 def fixtures(alias=False):

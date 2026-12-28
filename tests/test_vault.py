@@ -7,8 +7,8 @@ import tempfile
 import unittest
 from pathlib import Path
 
-from guard import Guard, catalog, validate
-from pipeline import DEFAULT, FILES, build, cohort, identity
+from backend.guard import Guard, catalog, validate
+from backend.pipeline import DEFAULT, FILES, build, cohort, identity
 
 
 def checks():

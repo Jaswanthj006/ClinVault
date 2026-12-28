@@ -1,7 +1,7 @@
 """New populations on every run, using only the supplied schema and clinical terms.
 
 Expected sets are assigned by event construction, independent of the implementation.
-Run against full original headers with python3 test_holdout.py --data-dir PATH.
+Run against full original headers with python3 -m tests.test_holdout --data-dir PATH.
 """
 
 import argparse
@@ -17,7 +17,7 @@ from datetime import date, timedelta
 from pathlib import Path
 
 import main
-from pipeline import DEFAULT, build, cohort, identity
+from backend.pipeline import DEFAULT, build, cohort, identity
 
 HEADERS = {
     "patients": "Id BIRTHDATE DEATHDATE SSN FIRST LAST ADDRESS",

@@ -8,7 +8,7 @@ const { execFileSync } = require("node:child_process");
 const base = process.env.CLIN_URL || "http://127.0.0.1:8000";
 async function run() {
   const temp = fs.mkdtempSync(path.join(os.tmpdir(), "cv-examples-"));
-  execFileSync("python3", ["test_imports.py", temp]);
+  execFileSync("python3", ["-m", "tests.test_imports", temp]);
   const browser = await chromium.launch({ channel: "chrome" });
   const p = await browser.newPage();
   const errors = [];

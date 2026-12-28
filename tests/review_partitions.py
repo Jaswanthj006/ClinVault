@@ -9,8 +9,8 @@ import tempfile
 from contextlib import ExitStack, closing
 from pathlib import Path
 
-from pipeline import DEFAULT, FILES, build, cohort, identity
-from verify import independent_members
+from backend.pipeline import DEFAULT, FILES, build, cohort, identity
+from tests.verify import independent_members
 
 
 def check(source, seed):

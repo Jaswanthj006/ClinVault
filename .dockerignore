@@ -1,5 +1,13 @@
 *
-!*.py
-!*.json
-!web/
-!web/*
+!main.py
+!backend/
+backend/*
+!backend/*.py
+!backend/*.json
+!tests/
+tests/*
+!tests/*.py
+!ui/
+ui/*
+!ui/web/
+!ui/web/*
