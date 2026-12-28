@@ -1,0 +1,11 @@
+data/
+.private/
+__pycache__/
+*.zip
+*.csv
+*.db*
+*.pdf
+.env*
+
+!ClinVault-design.pdf
+ui/node_modules/
